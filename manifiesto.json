@@ -1,0 +1,879 @@
+{
+    "version":  "30/12/2026 04:30",
+    "numero":  202612300430,
+    "instalador":  4,
+    "archivos":  {
+                     "mods/addictives-4.0.7-neoforge.jar":  {
+                                                                "sha1":  "2956c45aaa0428038433ec5445c71728f621da79",
+                                                                "url":  "https://mediafilez.forgecdn.net/files/9958/751/addictives-4.0.7-neoforge.jar"
+                                                            },
+                     "mods/almanac-neoforge-1.21.1-1.26.11.1.jar":  {
+                                                                        "sha1":  "b5c46d36aebc046f8f57ffef430dfe3aeb805320",
+                                                                        "url":  "https://cdn.modrinth.com/data/Gi02250Z/versions/hvOxynOa/almanac-neoforge-1.21.1-1.26.11.1.jar"
+                                                                    },
+                     "mods/AmbientSounds_NEOFORGE_v6.4.1_mc1.21.1.jar":  {
+                                                                             "sha1":  "79d620effc6e99d9158cb9bd3cf6ae965716388a",
+                                                                             "url":  "https://cdn.modrinth.com/data/fM515JnW/versions/T5hbW7m4/AmbientSounds_NEOFORGE_v6.4.1_mc1.21.1.jar"
+                                                                         },
+                     "mods/amendments-1.21-2.3.7-neoforge.jar":  {
+                                                                     "sha1":  "33e4f9052ea1110c628a6b16cea73c9934b6a43e",
+                                                                     "url":  "https://cdn.modrinth.com/data/6iTJugQR/versions/f5AlVVcs/amendments-1.21-2.3.7-neoforge.jar"
+                                                                 },
+                     "mods/another_furniture-neoforge-4.0.3.jar":  {
+                                                                       "sha1":  "36e2b147d86c31262bf8f7c571aeea683d71173d",
+                                                                       "url":  "https://cdn.modrinth.com/data/ulloLmqG/versions/cugGiMKt/another_furniture-neoforge-4.0.3.jar"
+                                                                   },
+                     "mods/appleskin-neoforge-mc1.21-3.0.9.jar":  {
+                                                                      "sha1":  "81cf0e668f991f83ac8820c386fbd6c9c3602246",
+                                                                      "url":  "https://cdn.modrinth.com/data/EsAfCjCV/versions/uAKA6Laj/appleskin-neoforge-mc1.21-3.0.9.jar"
+                                                                  },
+                     "mods/Aquaculture-1.21.1-2.7.22.jar":  {
+                                                                "sha1":  "972b0ab7f0f07f4dbcb00af80c1addf5325d0683",
+                                                                "url":  "https://cdn.modrinth.com/data/Vl1uNAuy/versions/EVDXfAI9/Aquaculture-1.21.1-2.7.22.jar"
+                                                            },
+                     "mods/aquaculturedelight-1.2.0-neoforge-1.21.1.jar":  {
+                                                                               "sha1":  "111393c07a98f29cab1de0d91965cc1bc6d9d73f",
+                                                                               "url":  "https://cdn.modrinth.com/data/U9GJqWrI/versions/VFpyJiVp/aquaculturedelight-1.2.0-neoforge-1.21.1.jar"
+                                                                           },
+                     "mods/architectury-13.0.12-neoforge.jar":  {
+                                                                    "sha1":  "646dace27624ac08ad8d229fe15f6601a8b7fbb2",
+                                                                    "url":  "https://cdn.modrinth.com/data/lhGA9TYQ/versions/xGfBrBzj/architectury-13.0.12-neoforge.jar"
+                                                                },
+                     "mods/ars_nouveau-1.21.1-5.14.0.jar":  {
+                                                                "sha1":  "34172009aa3bdef9449e863c4223fdbe947a891d",
+                                                                "url":  "https://cdn.modrinth.com/data/TKB6INcv/versions/QdnXYimH/ars_nouveau-1.21.1-5.14.0.jar"
+                                                            },
+                     "mods/artifacts-neoforge-13.2.5.jar":  {
+                                                                "sha1":  "fb6cd3be2d034dde369ffd7558c95c6daa44189e",
+                                                                "url":  "https://cdn.modrinth.com/data/P0Mu4wcQ/versions/lMfuK0o7/artifacts-neoforge-13.2.5.jar"
+                                                            },
+                     "mods/athena-neoforge-1.21.1-4.0.6.jar":  {
+                                                                   "sha1":  "4bcbdf388bd5e387beca7c627224aac33584b55b",
+                                                                   "url":  "https://cdn.modrinth.com/data/b1ZV3DIJ/versions/dJgL278E/athena-neoforge-1.21.1-4.0.6.jar"
+                                                               },
+                     "mods/bellsandwhistles-0.4.7-1.21.1.jar":  {
+                                                                    "sha1":  "85944080f8bd47dad64a8193a70662cd9ddbb200",
+                                                                    "url":  "https://cdn.modrinth.com/data/gJ5afkVv/versions/w0mifib8/bellsandwhistles-0.4.7-1.21.1.jar"
+                                                                },
+                     "mods/better-advanced-tooltips-2101.1.0-build.5.jar":  {
+                                                                                "sha1":  "5b73537b908764f2d3fd593a0f56a8b1b034bc50",
+                                                                                "url":  "https://cdn.modrinth.com/data/iHLDc0eo/versions/uPFbnD32/better-advanced-tooltips-2101.1.0-build.5.jar"
+                                                                            },
+                     "mods/bizarroland-0.18.0.jar":  {
+                                                         "sha1":  "06a534d65aa3e620e177e81ad11fd18cbb301c05",
+                                                         "url":  null
+                                                     },
+                     "mods/bizarromapa-0.3.1.jar":  {
+                                                        "sha1":  "de103dcf0ef0be3c442adb20e11984123b27b292",
+                                                        "url":  null
+                                                    },
+                     "mods/Botania-Revived-1.21.1-3.0.9-NeoForge.jar":  {
+                                                                            "sha1":  "b78776c27a8b4926f8d49d5042370620c163c749",
+                                                                            "url":  "https://mediafilez.forgecdn.net/files/10478/168/Botania-Revived-1.21.1-3.0.9-NeoForge.jar"
+                                                                        },
+                     "mods/BrewinAndChewin-neoforge-4.5.0+1.21.1.jar":  {
+                                                                            "sha1":  "bc86c776779b16dec386f4b667ff46d9e2ecb88d",
+                                                                            "url":  "https://cdn.modrinth.com/data/hIu9KJTT/versions/MbcR48Ou/BrewinAndChewin-neoforge-4.5.0%2B1.21.1.jar"
+                                                                        },
+                     "mods/carryon-neoforge-1.21.1-2.2.8.jar":  {
+                                                                    "sha1":  "8c82ba56cc0341633ecebde9480c69cc48d98ddf",
+                                                                    "url":  "https://cdn.modrinth.com/data/joEfVgkn/versions/2Zp8DMwR/carryon-neoforge-1.21.1-2.2.8.jar"
+                                                                },
+                     "mods/chat_heads-0.15.7-neoforge-1.21.jar":  {
+                                                                      "sha1":  "536b2af675229d2a33eb4cf5afbe7148a62d5f3f",
+                                                                      "url":  "https://cdn.modrinth.com/data/Wb5oqrBJ/versions/ZPylso9i/chat_heads-0.15.7-neoforge-1.21.jar"
+                                                                  },
+                     "mods/chipped-neoforge-1.21.1-4.0.2.jar":  {
+                                                                    "sha1":  "6f5395f58139802edfde7cb9170279f92f291971",
+                                                                    "url":  "https://cdn.modrinth.com/data/BAscRYKm/versions/eqVowbGc/chipped-neoforge-1.21.1-4.0.2.jar"
+                                                                },
+                     "mods/chococraft-1.21.1-neoforge-0.11.12.jar":  {
+                                                                         "sha1":  "b9ef3d215d08348b2b29cf58b9683a9a9c81ac05",
+                                                                         "url":  "https://cdn.modrinth.com/data/bPTEaC7v/versions/1Bcz0w79/chococraft-1.21.1-neoforge-0.11.12.jar"
+                                                                     },
+                     "mods/Chunky-NeoForge-1.4.23.jar":  {
+                                                             "sha1":  "ab0c74743a653020fe2dfc4986b43e893947f3e9",
+                                                             "url":  "https://cdn.modrinth.com/data/fALzjamp/versions/LuFhm4eU/Chunky-NeoForge-1.4.23.jar"
+                                                         },
+                     "mods/cloth-config-15.0.166-neoforge.jar":  {
+                                                                     "sha1":  "f884a24fd4ff2f6ad94bc6524e5a03611f4eeb28",
+                                                                     "url":  "https://cdn.modrinth.com/data/9s6osm5g/versions/hKRoaPL6/cloth-config-15.0.166-neoforge.jar"
+                                                                 },
+                     "mods/collective-1.21.1-9.7.jar":  {
+                                                            "sha1":  "ccf9e3ee999610e4aa74e633791215a366e5345b",
+                                                            "url":  "https://cdn.modrinth.com/data/e0M1UDsY/versions/U8IXsFNj/collective-1.21.1-9.7.jar"
+                                                        },
+                     "mods/comforts-neoforge-9.0.5+1.21.1.jar":  {
+                                                                     "sha1":  "21d6bee3821d62fe3356c51fb1d697871a3087ff",
+                                                                     "url":  "https://cdn.modrinth.com/data/SaCpeal4/versions/3kpPjcTc/comforts-neoforge-9.0.5%2B1.21.1.jar"
+                                                                 },
+                     "mods/Controlling-neoforge-1.21.1-19.0.7.jar":  {
+                                                                         "sha1":  "64b06920d5af018ae39f95fb32543e25f620e093",
+                                                                         "url":  "https://cdn.modrinth.com/data/xv94TkTM/versions/oxEkNE0l/Controlling-neoforge-1.21.1-19.0.7.jar"
+                                                                     },
+                     "mods/copycats-3.0.11+mc.1.21.1-neoforge.jar":  {
+                                                                         "sha1":  "020a921b43794bb2172d48a5e6ec4a4f56a681b9",
+                                                                         "url":  "https://cdn.modrinth.com/data/UT2M39wf/versions/zLlVJXf0/copycats-3.0.11%2Bmc.1.21.1-neoforge.jar"
+                                                                     },
+                     "mods/corpse-neoforge-1.21.1-1.1.22.jar":  {
+                                                                    "sha1":  "0d73e082e4d5c0f185aa8030bcefb68c259d1107",
+                                                                    "url":  "https://cdn.modrinth.com/data/WrpuIfhw/versions/SElnDbg1/corpse-neoforge-1.21.1-1.1.22.jar"
+                                                                },
+                     "mods/create-1.21.1-6.0.10.jar":  {
+                                                           "sha1":  "0e97e49837bed766e6f28a4c95b04885d6acc353",
+                                                           "url":  "https://cdn.modrinth.com/data/LNytGWDc/versions/UjX6dr61/create-1.21.1-6.0.10.jar"
+                                                       },
+                     "mods/create-central-kitchen-2.6.2b.jar":  {
+                                                                    "sha1":  "796355e592455c84c4eee8b7cd998734a9500c0d",
+                                                                    "url":  "https://cdn.modrinth.com/data/btq68HMO/versions/qZxkZR8W/create-central-kitchen-2.6.2b.jar"
+                                                                },
+                     "mods/createaddition-1.7.2.jar":  {
+                                                           "sha1":  "8e7158d3144b1ee97e58092fe006675b0e09f6d8",
+                                                           "url":  "https://cdn.modrinth.com/data/kU1G12Nn/versions/hsjVajlP/createaddition-1.7.2.jar"
+                                                       },
+                     "mods/createdeco-2.2.0.jar":  {
+                                                       "sha1":  "b03b4726b3348bcb2c70e9ef5d0a4661b065d895",
+                                                       "url":  "https://cdn.modrinth.com/data/sMvUb4Rb/versions/gpYsjYWc/createdeco-2.2.0.jar"
+                                                   },
+                     "mods/CreateDragonsPlus-1.11.9.jar":  {
+                                                               "sha1":  "67ffcb61207a7dbc6b1e70f0473ddbacb19d44eb",
+                                                               "url":  "https://cdn.modrinth.com/data/dzb1a5WV/versions/b0u9vk8C/CreateDragonsPlus-1.11.9.jar"
+                                                           },
+                     "mods/CreativeCore_NEOFORGE_v2.13.59_mc1.21.1.jar":  {
+                                                                              "sha1":  "55c1844b44b0e9aebffddee811429d1d06db2778",
+                                                                              "url":  "https://cdn.modrinth.com/data/OsZiaDHq/versions/Z1K0Wxbf/CreativeCore_NEOFORGE_v2.13.59_mc1.21.1.jar"
+                                                                          },
+                     "mods/cristellib-neoforge-1.21.1-3.1.7.jar":  {
+                                                                       "sha1":  "d250804b7ecea365bc736ec36ec6fc3f933917f1",
+                                                                       "url":  "https://cdn.modrinth.com/data/cl223EMc/versions/Sduz0AWP/cristellib-neoforge-1.21.1-3.1.7.jar"
+                                                                   },
+                     "mods/crittersandcompanions-neoforge-1.21.1-2.7.1.jar":  {
+                                                                                  "sha1":  "ee830e3e94e401d4d2e4ac8d9e65f2f838e7fbb9",
+                                                                                  "url":  "https://cdn.modrinth.com/data/Yd4wb5wZ/versions/zEJAY7PW/crittersandcompanions-neoforge-1.21.1-2.7.1.jar"
+                                                                              },
+                     "mods/culturaldelights-1.21.1-0.19.9.jar":  {
+                                                                     "sha1":  "f2e221d05bbab579190ff845c427b42210ce6b3b",
+                                                                     "url":  "https://cdn.modrinth.com/data/YttyNOFA/versions/1KxbKFYC/culturaldelights-1.21.1-0.19.9.jar"
+                                                                 },
+                     "mods/curios-neoforge-9.6.1+1.21.1.jar":  {
+                                                                   "sha1":  "0655348ff267e114dff016332ea7ed4527b43284",
+                                                                   "url":  "https://cdn.modrinth.com/data/vvuO3ImH/versions/8lywiRts/curios-neoforge-9.6.1%2B1.21.1.jar"
+                                                               },
+                     "mods/delightlib-26.05.18-1.21-neoforge.jar":  {
+                                                                        "sha1":  "67ee97c66767ae6cc15b0ad3867abfdbfa203ca4",
+                                                                        "url":  "https://cdn.modrinth.com/data/rmDY6fYt/versions/wCR4QGbG/delightlib-26.05.18-1.21-neoforge.jar"
+                                                                    },
+                     "mods/DoggyTalentsNext-1.21.1-1.19.3.jar":  {
+                                                                     "sha1":  "4109482f2d0701f4e3999408333caba9260634d6",
+                                                                     "url":  "https://cdn.modrinth.com/data/oXgmplvv/versions/q5rkuGXe/DoggyTalentsNext-1.21.1-1.19.3.jar"
+                                                                 },
+                     "mods/drippyloadingscreen-earlywindow_neoforge_3.2.1_MC_1.21.1.jar":  {
+                                                                                               "sha1":  "785cde8945e855a897c3791f4913c63e97266430",
+                                                                                               "url":  "https://cdn.modrinth.com/data/k3TlcLvL/versions/uXuaYpg4/drippyloadingscreen-earlywindow_neoforge_3.2.1_MC_1.21.1.jar"
+                                                                                           },
+                     "mods/drippyloadingscreen_neoforge_3.2.1_MC_1.21.1.jar":  {
+                                                                                   "sha1":  "4f1c245300e6c267fc0f6876d6a7c523fbece091",
+                                                                                   "url":  "https://cdn.modrinth.com/data/v3CYg2V9/versions/izSIyH5o/drippyloadingscreen_neoforge_3.2.1_MC_1.21.1.jar"
+                                                                               },
+                     "mods/easy_npc-neoforge-1.21.1-7.24.0.jar":  {
+                                                                      "sha1":  "070cfa5bd38c05fefaa0d6b7c50cb0130cd14c7d",
+                                                                      "url":  "https://cdn.modrinth.com/data/Epm6R3P2/versions/kkQc1hfZ/easy_npc-neoforge-1.21.1-7.24.0.jar"
+                                                                  },
+                     "mods/easy_npc_bundle-neoforge-1.21.1-7.24.0.jar":  {
+                                                                             "sha1":  "40f855bdce1cb2c62e0e72c8109e54da4f8e947c",
+                                                                             "url":  "https://cdn.modrinth.com/data/CgGEe1h3/versions/CX16ov7F/easy_npc_bundle-neoforge-1.21.1-7.24.0.jar"
+                                                                         },
+                     "mods/easy_npc_config_ui-neoforge-1.21.1-7.24.0.jar":  {
+                                                                                "sha1":  "376d4b24554a43711b992c95d13080e5efbe91d8",
+                                                                                "url":  "https://cdn.modrinth.com/data/uTGjf7vA/versions/z6w73VeI/easy_npc_config_ui-neoforge-1.21.1-7.24.0.jar"
+                                                                            },
+                     "mods/emotecraft-for-MC1.21.1-2.4.12-neoforge.jar":  {
+                                                                              "sha1":  "1228c7597c4b6cbaec10a090f9b5b471ca9042d4",
+                                                                              "url":  "https://cdn.modrinth.com/data/pZ2wrerK/versions/fu6N0NgM/emotecraft-for-MC1.21.1-2.4.12-neoforge.jar"
+                                                                          },
+                     "mods/entityculling-neoforge-1.12.3-mc1.21.1.jar":  {
+                                                                             "sha1":  "70b0e98f8f44c7b2d00d9249a2c88b07ae2cf604",
+                                                                             "url":  "https://cdn.modrinth.com/data/NNAgCjsB/versions/pp9lpd91/entityculling-neoforge-1.12.3-mc1.21.1.jar"
+                                                                         },
+                     "mods/everycomp-1.21-2.11.65-neoforge.jar":  {
+                                                                      "sha1":  "b3996d652d1db56633deafdcc8f36172f2e86312",
+                                                                      "url":  "https://cdn.modrinth.com/data/eiktJyw1/versions/nXLlio7p/everycomp-1.21-2.11.65-neoforge.jar"
+                                                                  },
+                     "mods/expandeddelight-0.1.4.jar":  {
+                                                            "sha1":  "cf26fe18c3a9deec525fe0f0e7c2d3b9f4e9f484",
+                                                            "url":  "https://cdn.modrinth.com/data/e9V6wFcR/versions/RTRYPIJp/expandeddelight-0.1.4.jar"
+                                                        },
+                     "mods/exposure-neoforge-1.21.1-1.9.21.jar":  {
+                                                                      "sha1":  "6964c32c57f27297d2d773b2ff6d43b3807fa32a",
+                                                                      "url":  "https://cdn.modrinth.com/data/hB899VmG/versions/tjX0GpFW/exposure-neoforge-1.21.1-1.9.21.jar"
+                                                                  },
+                     "mods/fancymenu_neoforge_3.11.2_MC_1.21.1.jar":  {
+                                                                          "sha1":  "9433f75ff1e4f78d92167c449e814a3435aa11eb",
+                                                                          "url":  "https://cdn.modrinth.com/data/Wq5SjeWM/versions/5tFSgsvL/fancymenu_neoforge_3.11.2_MC_1.21.1.jar"
+                                                                      },
+                     "mods/FarmersDelight-1.21.1-1.3.4.jar":  {
+                                                                  "sha1":  "27675ddfcb8cc37e6ea1ab6c15051c7949d94657",
+                                                                  "url":  "https://cdn.modrinth.com/data/R2OftAxM/versions/XTVZDOol/FarmersDelight-1.21.1-1.3.4.jar"
+                                                              },
+                     "mods/ferritecore-7.0.3-neoforge.jar":  {
+                                                                 "sha1":  "9563692efb708b6b568df27a01ec52f6311928ef",
+                                                                 "url":  "https://cdn.modrinth.com/data/uXXizFIs/versions/x7kQWVju/ferritecore-7.0.3-neoforge.jar"
+                                                             },
+                     "mods/fetzisasiandeco-neoforge-1.8.2.2-1.21.1.jar":  {
+                                                                              "sha1":  "c776df00b0e25d71a7a84c0d1bee75f8a26f2573",
+                                                                              "url":  "https://cdn.modrinth.com/data/Eg3hDPUB/versions/wERf5LxS/fetzisasiandeco-neoforge-1.8.2.2-1.21.1.jar"
+                                                                          },
+                     "mods/FramedBlocks-10.6.3.jar":  {
+                                                          "sha1":  "4e3d28804fdc2c0be4d71d444f18b85d2c863b01",
+                                                          "url":  "https://cdn.modrinth.com/data/wbgfS34j/versions/5g0Yxvfb/FramedBlocks-10.6.3.jar"
+                                                      },
+                     "mods/ftb-chunks-neoforge-2101.1.25.jar":  {
+                                                                    "sha1":  "41188aab15ee24572ed045e3af9ff49732fae227",
+                                                                    "url":  "https://maven.ftb.dev/releases/dev/ftb/mods/ftb-chunks-neoforge/2101.1.25/ftb-chunks-neoforge-2101.1.25.jar"
+                                                                },
+                     "mods/ftb-library-neoforge-2101.1.41.jar":  {
+                                                                     "sha1":  "74f01c5288fa370996e18260597b46ec58bc4c55",
+                                                                     "url":  "https://maven.ftb.dev/releases/dev/ftb/mods/ftb-library-neoforge/2101.1.41/ftb-library-neoforge-2101.1.41.jar"
+                                                                 },
+                     "mods/ftb-quests-neoforge-2101.1.42.jar":  {
+                                                                    "sha1":  "d9572906eaf9d35737ccef7c9fcea5b1681b7950",
+                                                                    "url":  "https://maven.ftb.dev/releases/dev/ftb/mods/ftb-quests-neoforge/2101.1.42/ftb-quests-neoforge-2101.1.42.jar"
+                                                                },
+                     "mods/ftb-teams-neoforge-2101.1.12.jar":  {
+                                                                   "sha1":  "9c831fbbbccf2178827c3ccf278b2f2a0ce57306",
+                                                                   "url":  "https://maven.ftb.dev/releases/dev/ftb/mods/ftb-teams-neoforge/2101.1.12/ftb-teams-neoforge-2101.1.12.jar"
+                                                               },
+                     "mods/fzzy_config-0.7.7+fix1+1.21+neoforge.jar":  {
+                                                                           "sha1":  "aa04a2ddbce2f50b21d667d2f3e589f9e043e472",
+                                                                           "url":  "https://cdn.modrinth.com/data/hYykXjDp/versions/jRuOkBAG/fzzy_config-0.7.7%2Bfix1%2B1.21%2Bneoforge.jar"
+                                                                       },
+                     "mods/geckolib-neoforge-1.21.1-4.9.6.jar":  {
+                                                                     "sha1":  "56a92ca535021e7ebcc55c51617500d708416ca0",
+                                                                     "url":  "https://cdn.modrinth.com/data/8BmcQJ2H/versions/k7D9pAsm/geckolib-neoforge-1.21.1-4.9.6.jar"
+                                                                 },
+                     "mods/handcrafted-neoforge-1.21.1-4.0.3.jar":  {
+                                                                        "sha1":  "8ecd27f1d66f9b742cfae3c8ffa773765f574b52",
+                                                                        "url":  "https://cdn.modrinth.com/data/pJmCFF0p/versions/JfqnpP2Z/handcrafted-neoforge-1.21.1-4.0.3.jar"
+                                                                    },
+                     "mods/ImmediatelyFast-NeoForge-1.6.15+1.21.1.jar":  {
+                                                                             "sha1":  "f991166f7c82b493481c876e3c83c9fac4159671",
+                                                                             "url":  "https://cdn.modrinth.com/data/5ZwdcRci/versions/EJzmEPZV/ImmediatelyFast-NeoForge-1.6.15%2B1.21.1.jar"
+                                                                         },
+                     "mods/immersive_aircraft-neoforge-1.7.0+1.21.1.jar":  {
+                                                                               "sha1":  "5cf33cd634a88ec5728668bf13421645f11fbbe4",
+                                                                               "url":  "https://cdn.modrinth.com/data/x3HZvrj6/versions/xO17G766/immersive_aircraft-neoforge-1.7.0%2B1.21.1.jar"
+                                                                           },
+                     "mods/immersive_melodies-neoforge-0.8.6+1.21.1.jar":  {
+                                                                               "sha1":  "96d18828fa90ee94d7befcd688d496dc3662896f",
+                                                                               "url":  "https://cdn.modrinth.com/data/TaSmHw8V/versions/crGElCJr/immersive_melodies-neoforge-0.8.6%2B1.21.1.jar"
+                                                                           },
+                     "mods/immersive_paintings-neoforge-1.21.1-0.8.2.jar":  {
+                                                                                "sha1":  "b3e38ffcba8c639c2ac08074b6ddf7698f26cba4",
+                                                                                "url":  "https://cdn.modrinth.com/data/6txNkua3/versions/8fksg6yl/immersive_paintings-neoforge-1.21.1-0.8.2.jar"
+                                                                            },
+                     "mods/InventoryProfilesNext-neoforge-1.21.1-2.2.5.jar":  {
+                                                                                  "sha1":  "b09d7c0820c233ea34af54d0a3ab7ed510b32dcc",
+                                                                                  "url":  "https://cdn.modrinth.com/data/O7RBXm3n/versions/vjuNnHLv/InventoryProfilesNext-neoforge-1.21.1-2.2.5.jar"
+                                                                              },
+                     "mods/irons_lib-1.21.1-2.5.0.jar":  {
+                                                             "sha1":  "bff0d76b0b48ad39f55ffadd560e49f59fef644d",
+                                                             "url":  "https://cdn.modrinth.com/data/9nfaJPtX/versions/UhUo5Pkj/irons_lib-1.21.1-2.5.0.jar"
+                                                         },
+                     "mods/irons_spellbooks-1.21.1-3.16.5.jar":  {
+                                                                     "sha1":  "c64909cff66a7ed2ea5e932ca5e65d6cdcf6ad6c",
+                                                                     "url":  "https://cdn.modrinth.com/data/s4OWxYQQ/versions/ZRR0xe46/irons_spellbooks-1.21.1-3.16.5.jar"
+                                                                 },
+                     "mods/Jade-1.21.1-NeoForge-15.10.6.jar":  {
+                                                                   "sha1":  "88ee316e68900080b017f60c12162e2731924cf8",
+                                                                   "url":  "https://cdn.modrinth.com/data/nvQzSEkH/versions/eYz2YBGT/Jade-1.21.1-NeoForge-15.10.6.jar"
+                                                               },
+                     "mods/JadeAddons-1.21.1-NeoForge-6.1.2.jar":  {
+                                                                       "sha1":  "479b327078f8f0091e2413675d1236c931f68cf4",
+                                                                       "url":  "https://cdn.modrinth.com/data/xuDOzCLy/versions/O3F6Dkle/JadeAddons-1.21.1-NeoForge-6.1.2.jar"
+                                                                   },
+                     "mods/jei-1.21.1-neoforge-19.76.1.484.jar":  {
+                                                                      "sha1":  "fddcd847175d82282d6f406c9efa3ff1a95b71de",
+                                                                      "url":  "https://cdn.modrinth.com/data/u6dRKJwZ/versions/Eynzc0hl/jei-1.21.1-neoforge-19.76.1.484.jar"
+                                                                  },
+                     "mods/konkrete_neoforge_1.9.9_MC_1.21.jar":  {
+                                                                      "sha1":  "97771eb287d5ac7fe667d1df9493d5e54c8ca1fa",
+                                                                      "url":  "https://cdn.modrinth.com/data/J81TRJWm/versions/stJDU839/konkrete_neoforge_1.9.9_MC_1.21.jar"
+                                                                  },
+                     "mods/kotlinforforge-5.13.0-all.jar":  {
+                                                                "sha1":  "b1d5563f4e3db9ec4a4a2b371560aa171d6de237",
+                                                                "url":  "https://cdn.modrinth.com/data/ordsPcFz/versions/9ZlVvei8/kotlinforforge-5.13.0-all.jar"
+                                                            },
+                     "mods/kubejs-neoforge-2101.7.2-build.381.jar":  {
+                                                                         "sha1":  "b282ba250cdd247f319c016df02ff9e600caadb1",
+                                                                         "url":  "https://cdn.modrinth.com/data/umyGl7zF/versions/GDXCpKlp/kubejs-neoforge-2101.7.2-build.381.jar"
+                                                                     },
+                     "mods/letmedespawn-neoforge-1.21.1-1.26.11.1.jar":  {
+                                                                             "sha1":  "59f0390eb44ccb90a7d188143125b4d64a96b7e5",
+                                                                             "url":  "https://cdn.modrinth.com/data/vE2FN5qn/versions/83U4ROV4/letmedespawn-neoforge-1.21.1-1.26.11.1.jar"
+                                                                         },
+                     "mods/letsdo-beachparty-neoforge-2.1.7.jar":  {
+                                                                       "sha1":  "6218123d96c9528e165799bc199a99d356b5e711",
+                                                                       "url":  "https://cdn.modrinth.com/data/GyKzAh3l/versions/U1NOTEFX/letsdo-beachparty-neoforge-2.1.7.jar"
+                                                                   },
+                     "mods/letsdo-foundation-neoforge-1.1.3.jar":  {
+                                                                       "sha1":  "19013329d57de787694694afd56e7a0aba61929b",
+                                                                       "url":  "https://cdn.modrinth.com/data/fUmGbGfK/versions/gVoIQjhn/letsdo-foundation-neoforge-1.1.3.jar"
+                                                                   },
+                     "mods/letsdo-furniture-neoforge-1.1.11.jar":  {
+                                                                       "sha1":  "b01553e7f8ee2b2a96c42df0f0cbd93a48127558",
+                                                                       "url":  "https://cdn.modrinth.com/data/3JQDJrYW/versions/vVtpdidG/letsdo-furniture-neoforge-1.1.11.jar"
+                                                                   },
+                     "mods/letsdo-herbalbrews-neoforge-1.1.4.jar":  {
+                                                                        "sha1":  "22cddc92a7bca8d9816de608355a8329566e44cb",
+                                                                        "url":  "https://cdn.modrinth.com/data/Eh11TaTm/versions/kGYbyn9P/letsdo-herbalbrews-neoforge-1.1.4.jar"
+                                                                    },
+                     "mods/letsdo-meadow-neoforge-1.4.13.jar":  {
+                                                                    "sha1":  "85e433cf4fec552eaec1ecd01ccd230854e138a9",
+                                                                    "url":  "https://cdn.modrinth.com/data/ra7o6Sl7/versions/wlCmd5YJ/letsdo-meadow-neoforge-1.4.13.jar"
+                                                                },
+                     "mods/letsdo-vinery-neoforge-1.5.7.jar":  {
+                                                                   "sha1":  "6cfc36b361e8ce1f6dfa98259f5d265373018223",
+                                                                   "url":  "https://cdn.modrinth.com/data/1DWmBJVA/versions/UG2rQTsV/letsdo-vinery-neoforge-1.5.7.jar"
+                                                               },
+                     "mods/libIPN-neoforge-1.21.1-6.6.3.jar":  {
+                                                                   "sha1":  "baab9e8cae3d2b77b5e172b5694e465ee9f30d4a",
+                                                                   "url":  "https://cdn.modrinth.com/data/onSQdWhM/versions/BGe4KMlE/libIPN-neoforge-1.21.1-6.6.3.jar"
+                                                               },
+                     "mods/lionfishapi-3.1.jar":  {
+                                                      "sha1":  "353ca00ed118eb67cf11085abbbd699884722326",
+                                                      "url":  "https://cdn.modrinth.com/data/FoVacERa/versions/fTRMVgyZ/lionfishapi-3.1.jar"
+                                                  },
+                     "mods/lithium-neoforge-0.15.4+mc1.21.1.jar":  {
+                                                                       "sha1":  "97212e45c963730bbfc7c44780df99317814c21b",
+                                                                       "url":  "https://cdn.modrinth.com/data/gvQqBUqZ/versions/DDUrRVCA/lithium-neoforge-0.15.4%2Bmc1.21.1.jar"
+                                                                   },
+                     "mods/lootr-neoforge-1.21.1-1.11.38.128.jar":  {
+                                                                        "sha1":  "29c6b2b42aa3e6b6fd5df8a9277871185c859fd6",
+                                                                        "url":  "https://cdn.modrinth.com/data/EltpO5cN/versions/ptToQiRD/lootr-neoforge-1.21.1-1.11.38.128.jar"
+                                                                    },
+                     "mods/L_Ender\u0027s Cataclysm 1.21.1-3.33.jar":  {
+                                                                           "sha1":  "f0310277167c82fd16a5c2bab220b5c5c262f133",
+                                                                           "url":  "https://cdn.modrinth.com/data/46KJle7n/versions/PsPYpoCC/L_Ender%27s%20Cataclysm%201.21.1-3.33.jar"
+                                                                       },
+                     "mods/mcef-neoforge-2.1.6-1.21.1.jar":  {
+                                                                 "sha1":  "efc74c3bf0784f2c75004440bb1ea4ed15e2385c",
+                                                                 "url":  "https://cdn.modrinth.com/data/TObQ0HxZ/versions/euXLgkSB/mcef-neoforge-2.1.6-1.21.1.jar"
+                                                             },
+                     "mods/mcw-bridges-3.1.2-mc1.21.1neoforge.jar":  {
+                                                                         "sha1":  "71ece28129789a2123cf07e79938f488d8675bb2",
+                                                                         "url":  "https://cdn.modrinth.com/data/GURcjz8O/versions/aQ7rY7ng/mcw-bridges-3.1.2-mc1.21.1neoforge.jar"
+                                                                     },
+                     "mods/mcw-doors-1.1.5-mc1.21.1neoforge.jar":  {
+                                                                       "sha1":  "c127904f23db1a641dd9e065ec51c5c177cb4cd7",
+                                                                       "url":  "https://cdn.modrinth.com/data/kNxa8z3e/versions/u7BRX44F/mcw-doors-1.1.5-mc1.21.1neoforge.jar"
+                                                                   },
+                     "mods/mcw-furniture-3.4.1-mc1.21.1neoforge.jar":  {
+                                                                           "sha1":  "3dccc819f14bcc60b3683edd82ca8c5e64964229",
+                                                                           "url":  "https://cdn.modrinth.com/data/dtWC90iB/versions/Z5V3Ps7S/mcw-furniture-3.4.1-mc1.21.1neoforge.jar"
+                                                                       },
+                     "mods/mcw-lights-1.1.5-mc1.21.1neoforge.jar":  {
+                                                                        "sha1":  "13c1107caf26b2c60d8626b3658b26cc7f634b38",
+                                                                        "url":  "https://cdn.modrinth.com/data/w4an97C2/versions/5U2kQZIL/mcw-lights-1.1.5-mc1.21.1neoforge.jar"
+                                                                    },
+                     "mods/mcw-mcwfences-1.2.1-mc1.21.1neoforge.jar":  {
+                                                                           "sha1":  "b5580c3fc521ed8bf4db3e407bd590efc317f74d",
+                                                                           "url":  "https://cdn.modrinth.com/data/GmwLse2I/versions/jVdb0r4W/mcw-mcwfences-1.2.1-mc1.21.1neoforge.jar"
+                                                                       },
+                     "mods/mcw-mcwpaths-1.1.1-mc1.21.1neoforge.jar":  {
+                                                                          "sha1":  "4bb7e1d28eef19f87438881b0f582a15297b95ae",
+                                                                          "url":  "https://cdn.modrinth.com/data/VRLhWB91/versions/tlymsxUG/mcw-mcwpaths-1.1.1-mc1.21.1neoforge.jar"
+                                                                      },
+                     "mods/mcw-mcwstairs-1.0.2-mc1.21.1neoforge.jar":  {
+                                                                           "sha1":  "1ee43d693c821efc955a74e551f94372af90a140",
+                                                                           "url":  "https://cdn.modrinth.com/data/iP3wH1ha/versions/4t8L0dGP/mcw-mcwstairs-1.0.2-mc1.21.1neoforge.jar"
+                                                                       },
+                     "mods/mcw-mcwwindows-2.4.2-mc1.21.1neoforge.jar":  {
+                                                                            "sha1":  "eb1d3c118acb450cc2fe14c2ce7ce247a1bca60c",
+                                                                            "url":  "https://cdn.modrinth.com/data/C7I0BCni/versions/rQUE4LCz/mcw-mcwwindows-2.4.2-mc1.21.1neoforge.jar"
+                                                                        },
+                     "mods/mcw-paintings-1.1.0-mc1.21.1neoforge.jar":  {
+                                                                           "sha1":  "7e637b44624da6a3b7cd6cfd26324c3f116d4da6",
+                                                                           "url":  "https://cdn.modrinth.com/data/okE6QVAY/versions/W9QHKmDh/mcw-paintings-1.1.0-mc1.21.1neoforge.jar"
+                                                                       },
+                     "mods/mcw-roofs-2.3.2-mc1.21.1neoforge.jar":  {
+                                                                       "sha1":  "05806ff152fab56f7c1b4b215d772ea73611283d",
+                                                                       "url":  "https://cdn.modrinth.com/data/B8jaH3P1/versions/jiXRXiSt/mcw-roofs-2.3.2-mc1.21.1neoforge.jar"
+                                                                   },
+                     "mods/mcw-trapdoors-1.1.5-mc1.21.1neoforge.jar":  {
+                                                                           "sha1":  "1f8b59e31f889f53b6296b42ee09d447e7e56620",
+                                                                           "url":  "https://cdn.modrinth.com/data/n2fvCDlM/versions/StnP0RNi/mcw-trapdoors-1.1.5-mc1.21.1neoforge.jar"
+                                                                       },
+                     "mods/melody_neoforge_1.0.10_MC_1.21.jar":  {
+                                                                     "sha1":  "e83052a92c4ca0016bcfe7f0207273983dc84698",
+                                                                     "url":  "https://cdn.modrinth.com/data/CVT4pFB2/versions/efcdRVZP/melody_neoforge_1.0.10_MC_1.21.jar"
+                                                                 },
+                     "mods/mezz_config-1.21.1-neoforge-0.7.6-standalone.jar":  {
+                                                                                   "sha1":  "1253984011719f6b2f34836b68c0fd0bfbba96dd",
+                                                                                   "url":  "https://cdn.modrinth.com/data/7tEfOcA7/versions/SRjy4ICI/mezz_config-1.21.1-neoforge-0.7.6-standalone.jar"
+                                                                               },
+                     "mods/modernfix-neoforge-5.29.0+mc1.21.1.jar":  {
+                                                                         "sha1":  "f73bb3a14c24d90977e63e47c69e50d068b116a6",
+                                                                         "url":  "https://cdn.modrinth.com/data/nmDcB62a/versions/LNWemKr5/modernfix-neoforge-5.29.0%2Bmc1.21.1.jar"
+                                                                     },
+                     "mods/moonlight-1.21.1-3.9.7-neoforge.jar":  {
+                                                                      "sha1":  "54524dfe517241d70a1702b39c1da881cfc3cdc4",
+                                                                      "url":  "https://cdn.modrinth.com/data/twkfQtEc/versions/Knz2URAH/moonlight-1.21.1-3.9.7-neoforge.jar"
+                                                                  },
+                     "mods/moredelight-26.05.20a-1.21-neoforge.jar":  {
+                                                                          "sha1":  "53ba48fc2dc3d96f0bc24cc0f85586ff8d740942",
+                                                                          "url":  "https://cdn.modrinth.com/data/znHQQtuU/versions/DpW4EgJo/moredelight-26.05.20a-1.21-neoforge.jar"
+                                                                      },
+                     "mods/more_quest_types-neoforge-1.4.2.jar":  {
+                                                                      "sha1":  "22d71ecd3a5d34d4412535f7b08f05821326afec",
+                                                                      "url":  "https://cdn.modrinth.com/data/jE4d4DOP/versions/PIjGDTTd/more_quest_types-neoforge-1.4.2.jar"
+                                                                  },
+                     "mods/MouseTweaks-neoforge-mc1.21-2.26.1.jar":  {
+                                                                         "sha1":  "6dae57f4f50f7808d2ed9a18f6cd1c0d4640c6bc",
+                                                                         "url":  "https://cdn.modrinth.com/data/aC3cM3Vq/versions/9I21YYxf/MouseTweaks-neoforge-mc1.21-2.26.1.jar"
+                                                                     },
+                     "mods/naturalist-2.0.7-neoforge-1.21.1.jar":  {
+                                                                       "sha1":  "a7f9f6d9991880c377d2248af5c1ea05a0aa1039",
+                                                                       "url":  "https://cdn.modrinth.com/data/F8BQNPWX/versions/9Yn8ig4c/naturalist-2.0.7-neoforge-1.21.1.jar"
+                                                                   },
+                     "mods/oceansdelight-neoforge-1.0.4-1.21.1.jar":  {
+                                                                          "sha1":  "2246edd8fc1bbf60422f5099854c1de0b2a439c9",
+                                                                          "url":  "https://cdn.modrinth.com/data/DGiq4ZSW/versions/ja5Qg1xw/oceansdelight-neoforge-1.0.4-1.21.1.jar"
+                                                                      },
+                     "mods/Patchouli-1.21.1-93-NEOFORGE.jar":  {
+                                                                   "sha1":  "5413bb9b8fc35ebe46b06b48bf9afafbd8471140",
+                                                                   "url":  "https://cdn.modrinth.com/data/nU0bVIaL/versions/BIogJv2D/Patchouli-1.21.1-93-NEOFORGE.jar"
+                                                               },
+                     "mods/player-animation-lib-forge-2.0.4+1.21.1.jar":  {
+                                                                              "sha1":  "05be8ddcc78532b9a5520c718edc6c971cd0057c",
+                                                                              "url":  "https://cdn.modrinth.com/data/gedNE4y2/versions/HJZB6bmA/player-animation-lib-forge-2.0.4%2B1.21.1.jar"
+                                                                          },
+                     "mods/railways-0.3.0-alpha.2+neoforge-mc1.21.1.jar":  {
+                                                                               "sha1":  "b8c600b906cf7c6ad4fe04fc013e8fc610662d54",
+                                                                               "url":  "https://cdn.modrinth.com/data/L3Jv0QZI/versions/xtIfPFWg/railways-0.3.0-alpha.2%2Bneoforge-mc1.21.1.jar"
+                                                                           },
+                     "mods/resourcefullib-neoforge-1.21-3.0.12.jar":  {
+                                                                          "sha1":  "24389c8e48ff0e8594e4686b750c494c66a5f8df",
+                                                                          "url":  "https://cdn.modrinth.com/data/G1hIVOrD/versions/x99nCLTm/resourcefullib-neoforge-1.21-3.0.12.jar"
+                                                                      },
+                     "mods/rhino-2101.2.7-build.85.jar":  {
+                                                              "sha1":  "3c8d34c7efe9e42fc90506acbf9fc842d36f9a42",
+                                                              "url":  "https://cdn.modrinth.com/data/sk9knFPE/versions/cQ4POTah/rhino-2101.2.7-build.85.jar"
+                                                          },
+                     "mods/Ribbits-1.21.1-NeoForge-4.1.6.jar":  {
+                                                                    "sha1":  "22dfd6a52d31bcab58b93c2d4a637ae1b2a01895",
+                                                                    "url":  "https://cdn.modrinth.com/data/8YcE8y4T/versions/XrUKaWrw/Ribbits-1.21.1-NeoForge-4.1.6.jar"
+                                                                },
+                     "mods/sabi-auth-1.0.0+neoforge.1.21.1.jar":  {
+                                                                      "sha1":  "ca20c960346c05a1c0b6af0c8421971e08565b91",
+                                                                      "url":  "https://github.com/sabi-mc/sabi-auth/releases/download/v1.0.0/sabi-auth-1.0.0%2Bneoforge.1.21.1.jar"
+                                                                  },
+                     "mods/ScalableLux-0.1.0.1+neoforge.1cb1e91-all.jar":  {
+                                                                               "sha1":  "d087823f3aec9e1ba5d8ec9b2888c35f95c06d4e",
+                                                                               "url":  "https://cdn.modrinth.com/data/Ps1zyz6x/versions/j10HNoNf/ScalableLux-0.1.0.1%2Bneoforge.1cb1e91-all.jar"
+                                                                           },
+                     "mods/Searchables-neoforge-1.21.1-1.0.2.jar":  {
+                                                                        "sha1":  "5b8a0b43a474c066371b2e16f9bfb88622552a74",
+                                                                        "url":  "https://cdn.modrinth.com/data/fuuu3xnx/versions/iEE85X0w/Searchables-neoforge-1.21.1-1.0.2.jar"
+                                                                    },
+                     "mods/SimpleBackups-1.21-4.0.21.jar":  {
+                                                                "sha1":  "35bb3b98f330e0f6d08466860157a578a1ecfca2",
+                                                                "url":  "https://cdn.modrinth.com/data/fzSKSXVK/versions/6JQL4qSR/SimpleBackups-1.21-4.0.21.jar"
+                                                            },
+                     "mods/sliceanddice-4.3.4-neoforge.jar":  {
+                                                                  "sha1":  "bfcb12d13465caf6743f200fbd755b72705011e4",
+                                                                  "url":  "https://cdn.modrinth.com/data/GmjmRQ0A/versions/D6mQaFRW/sliceanddice-4.3.4-neoforge.jar"
+                                                              },
+                     "mods/sodium-neoforge-0.8.15+mc1.21.1.jar":  {
+                                                                      "sha1":  "68c5a80d9b4d9a11ff585862cc2ad4b5d44f1d2e",
+                                                                      "url":  "https://cdn.modrinth.com/data/AANobbMI/versions/npJ9iftz/sodium-neoforge-0.8.15%2Bmc1.21.1.jar"
+                                                                  },
+                     "mods/sophisticatedbackpacks-1.21.1-3.26.27.2292.jar":  {
+                                                                                 "sha1":  "c255c4f2e6d1eb493a2d47e9d04430b94f9650fb",
+                                                                                 "url":  "https://cdn.modrinth.com/data/TyCTlI4b/versions/vhkbiwCN/sophisticatedbackpacks-1.21.1-3.26.27.2292.jar"
+                                                                             },
+                     "mods/sophisticatedcore-1.21.1-1.5.52.2544.jar":  {
+                                                                           "sha1":  "9a05a777a9132dd56791c0d92c1ff70e4d525d77",
+                                                                           "url":  "https://cdn.modrinth.com/data/nmoqTijg/versions/1LO8b7wj/sophisticatedcore-1.21.1-1.5.52.2544.jar"
+                                                                       },
+                     "mods/sound-physics-remastered-neoforge-1.21.1-1.5.5.jar":  {
+                                                                                     "sha1":  "e6e44dad18ace04a0fe7579a54af65a983a9b7bb",
+                                                                                     "url":  "https://cdn.modrinth.com/data/qyVF9oeo/versions/FzWntP3D/sound-physics-remastered-neoforge-1.21.1-1.5.5.jar"
+                                                                                 },
+                     "mods/spark-1.10.124-neoforge.jar":  {
+                                                              "sha1":  "9430cc2ab64ff89d698be593769fb9f9ee4efae6",
+                                                              "url":  "https://cdn.modrinth.com/data/l6YH9Als/versions/v5qtqRQi/spark-1.10.124-neoforge.jar"
+                                                          },
+                     "mods/spawn-4.0.8-1.21.1.jar":  {
+                                                         "sha1":  "3af0c476f36a3888f4686c181036a0a179a8b7b5",
+                                                         "url":  "https://cdn.modrinth.com/data/rex9wwpz/versions/OgmUYgeL/spawn-4.0.8-1.21.1.jar"
+                                                     },
+                     "mods/spiffyhud_neoforge_3.2.0_MC_1.21.1.jar":  {
+                                                                         "sha1":  "7fbd6f77be0762330e1e33b020914968223366f1",
+                                                                         "url":  "https://cdn.modrinth.com/data/wtOPHICQ/versions/rrmTevas/spiffyhud_neoforge_3.2.0_MC_1.21.1.jar"
+                                                                     },
+                     "mods/supplementaries-1.21.1-4.1.8-neoforge.jar":  {
+                                                                            "sha1":  "3b52d6c563c7a46ba9abb047a12153cf809e848e",
+                                                                            "url":  "https://cdn.modrinth.com/data/fFEIiSDQ/versions/MpRgZvM7/supplementaries-1.21.1-4.1.8-neoforge.jar"
+                                                                        },
+                     "mods/teallib-1.3.teal.jar":  {
+                                                       "sha1":  "b186cdfd311158858429e494ecd11e2157274eff",
+                                                       "url":  "https://cdn.modrinth.com/data/rLJ1qF79/versions/lZTBRemW/teallib-1.3.teal.jar"
+                                                   },
+                     "mods/TerraBlender-neoforge-1.21.1-4.1.0.8.jar":  {
+                                                                           "sha1":  "744394d979b422be560babf9df7a6800ede9ac5b",
+                                                                           "url":  "https://cdn.modrinth.com/data/kkmrDlKT/versions/6e8GCrLb/TerraBlender-neoforge-1.21.1-4.1.0.8.jar"
+                                                                       },
+                     "mods/t_and_t-fabric-neoforge-1.13.11.jar":  {
+                                                                      "sha1":  "8f00e36a11568c0b66bbdf5c0e9ee492e511b303",
+                                                                      "url":  "https://cdn.modrinth.com/data/DjLobEOy/versions/DZxwgj6V/t_and_t-fabric-neoforge-1.13.11.jar"
+                                                                  },
+                     "mods/villagernames-1.21.1-9.0.jar":  {
+                                                               "sha1":  "452b43c32ec68c40c4c94b20cb2d16e3b9317a3e",
+                                                               "url":  "https://cdn.modrinth.com/data/gqRXDo8B/versions/POeXKDAc/villagernames-1.21.1-9.0.jar"
+                                                           },
+                     "mods/voicechat-neoforge-1.21.1-2.6.22.jar":  {
+                                                                       "sha1":  "3b2001d8df61fe6dc03dcd5f5cd4a8f49821feb0",
+                                                                       "url":  "https://cdn.modrinth.com/data/9eGKb6K1/versions/2s7zUspF/voicechat-neoforge-1.21.1-2.6.22.jar"
+                                                                   },
+                     "mods/xaerominimap-neoforge-1.21.1-26.6.0.jar":  {
+                                                                          "sha1":  "551e8e2aa3498b506cc949a74606cdc0380e5e00",
+                                                                          "url":  "https://cdn.modrinth.com/data/1bokaNcj/versions/irjR7dHk/xaerominimap-neoforge-1.21.1-26.6.0.jar"
+                                                                      },
+                     "mods/xaeroworldmap-neoforge-1.21.1-1.47.0.jar":  {
+                                                                           "sha1":  "2936c9cb9dfbdab145fe6f1e8ae2c68915246a5f",
+                                                                           "url":  "https://cdn.modrinth.com/data/NcUtCpym/versions/SnQ4SoDe/xaeroworldmap-neoforge-1.21.1-1.47.0.jar"
+                                                                       },
+                     "mods/xercapaint-neoforge-1.21.1-3.0.0.jar":  {
+                                                                       "sha1":  "ec472e22adadc2ea6dcf5bbba621096ca7e078a1",
+                                                                       "url":  "https://cdn.modrinth.com/data/YOs4tZea/versions/V6xYiN2f/xercapaint-neoforge-1.21.1-3.0.0.jar"
+                                                                   },
+                     "mods/yet_another_config_lib_v3-3.8.2+1.21.1-neoforge.jar":  {
+                                                                                      "sha1":  "fe270c9f6e0a8142cf316944087f5109cef08bbb",
+                                                                                      "url":  "https://cdn.modrinth.com/data/1eAoo2KR/versions/7TVdVtxF/yet_another_config_lib_v3-3.8.2%2B1.21.1-neoforge.jar"
+                                                                                  },
+                     "mods/YungsApi-1.21.1-NeoForge-5.1.9.jar":  {
+                                                                     "sha1":  "2c4b740c8ad27bbcb2a21b85b64f011b809aed91",
+                                                                     "url":  "https://cdn.modrinth.com/data/Ua7DFN59/versions/2prKITKh/YungsApi-1.21.1-NeoForge-5.1.9.jar"
+                                                                 },
+                     "mods/YungsCaveBiomes-1.21.1-NeoForge-3.1.1.jar":  {
+                                                                            "sha1":  "bcab81f578b3cb31e599ae327c6634b9fa8d0f04",
+                                                                            "url":  "https://cdn.modrinth.com/data/cs7iGVq1/versions/HYGqXWqQ/YungsCaveBiomes-1.21.1-NeoForge-3.1.1.jar"
+                                                                        },
+                     "config/fancymenu/customizablemenus.txt":  {
+                                                                    "sha1":  "3cbdd8b554db8fd64e223b86e78cfb77ad14399c",
+                                                                    "url":  null
+                                                                },
+                     "config/fancymenu/custom_gui_screens.txt":  {
+                                                                     "sha1":  "50b4602527a4e3cfea6016ec001f3b68ace1d65c",
+                                                                     "url":  null
+                                                                 },
+                     "config/fancymenu/legacy_checklist.txt":  {
+                                                                   "sha1":  "f1569161a6ad24cc61b02dece317ea16e351ff1e",
+                                                                   "url":  null
+                                                               },
+                     "config/fancymenu/options.txt":  {
+                                                          "sha1":  "041f59ef27e807791eca2908c6640a04d51997ba",
+                                                          "url":  null
+                                                      },
+                     "config/fancymenu/assets/bizarroland/btn_entrar.png":  {
+                                                                                "sha1":  "05c1ed7681757cd1f1be874783f0188aae9713ef",
+                                                                                "url":  null
+                                                                            },
+                     "config/fancymenu/assets/bizarroland/btn_entrar_h.png":  {
+                                                                                  "sha1":  "26981841c2a4e31aa0941374a27468f499895b92",
+                                                                                  "url":  null
+                                                                              },
+                     "config/fancymenu/assets/bizarroland/btn_largo.png":  {
+                                                                               "sha1":  "f68669f4d03147fb9015f9419ea3d1524d82d06a",
+                                                                               "url":  null
+                                                                           },
+                     "config/fancymenu/assets/bizarroland/btn_largo_h.png":  {
+                                                                                 "sha1":  "3ad6d6f9010b94c1f720a8cafc75c9e7d710534e",
+                                                                                 "url":  null
+                                                                             },
+                     "config/fancymenu/assets/bizarroland/btn_medio.png":  {
+                                                                               "sha1":  "09a2365d055dd92770f4564140db872bdf057322",
+                                                                               "url":  null
+                                                                           },
+                     "config/fancymenu/assets/bizarroland/btn_medio_h.png":  {
+                                                                                 "sha1":  "04742992b2c6a971baf88e7540de601fcac7c5f3",
+                                                                                 "url":  null
+                                                                             },
+                     "config/fancymenu/assets/bizarroland/carga_barra.png":  {
+                                                                                 "sha1":  "5d454b3c3742c0dcbb640d0b18d6b3d5e367dc42",
+                                                                                 "url":  null
+                                                                             },
+                     "config/fancymenu/assets/bizarroland/carga_fondo.png":  {
+                                                                                 "sha1":  "66ab9882084a11f3f9b05dc0fbb2719c97d1638a",
+                                                                                 "url":  null
+                                                                             },
+                     "config/fancymenu/assets/bizarroland/carga_paloma.png":  {
+                                                                                  "sha1":  "224c3a9e780fb4ffd506d0c731a9de658646dd94",
+                                                                                  "url":  null
+                                                                              },
+                     "config/fancymenu/assets/bizarroland/carga_relleno.png":  {
+                                                                                   "sha1":  "5056e236d31b9b70c6fd6eb4e497b24f9e1ed5ed",
+                                                                                   "url":  null
+                                                                               },
+                     "config/fancymenu/assets/bizarroland/cielo.png":  {
+                                                                           "sha1":  "e0ce8369875783e539b7d00008739b627718a2e7",
+                                                                           "url":  null
+                                                                       },
+                     "config/fancymenu/assets/bizarroland/frases.txt":  {
+                                                                            "sha1":  "1666ac3ffed2aac21f5d5265678b5d9a5ceb256e",
+                                                                            "url":  null
+                                                                        },
+                     "config/fancymenu/assets/bizarroland/hud_aire.png":  {
+                                                                              "sha1":  "675b9af4e61dbbb085f2b3e0f40e613880219f28",
+                                                                              "url":  null
+                                                                          },
+                     "config/fancymenu/assets/bizarroland/hud_alerta.png":  {
+                                                                                "sha1":  "a3670894a2ae484f27d7ddb701048f1842160d5d",
+                                                                                "url":  null
+                                                                            },
+                     "config/fancymenu/assets/bizarroland/hud_armadura.png":  {
+                                                                                  "sha1":  "3096927b17f52415977a9fed49a52b1e8eb2b1f9",
+                                                                                  "url":  null
+                                                                              },
+                     "config/fancymenu/assets/bizarroland/hud_comida.png":  {
+                                                                                "sha1":  "e93b76a87437a7afef608fd5bdf1ddf7e3aea498",
+                                                                                "url":  null
+                                                                            },
+                     "config/fancymenu/assets/bizarroland/hud_extra.png":  {
+                                                                               "sha1":  "8eadb87a4d442c2899bfb35fa3034b1ca42111cc",
+                                                                               "url":  null
+                                                                           },
+                     "config/fancymenu/assets/bizarroland/hud_fondo.png":  {
+                                                                               "sha1":  "38147f91192c14f57d7b1a80a60690f5d15ece1e",
+                                                                               "url":  null
+                                                                           },
+                     "config/fancymenu/assets/bizarroland/hud_fondo_s.png":  {
+                                                                                 "sha1":  "4eccc70d376508f7f6036e2cdbbdff9b2a4fa64c",
+                                                                                 "url":  null
+                                                                             },
+                     "config/fancymenu/assets/bizarroland/hud_fondo_xp.png":  {
+                                                                                  "sha1":  "6afa357605aff953909369c75fd78a3638816f17",
+                                                                                  "url":  null
+                                                                              },
+                     "config/fancymenu/assets/bizarroland/hud_saciedad.png":  {
+                                                                                  "sha1":  "8463d4b80f614efed7fe49156f3459c8a0a3a1cf",
+                                                                                  "url":  null
+                                                                              },
+                     "config/fancymenu/assets/bizarroland/hud_tarjeta.png":  {
+                                                                                 "sha1":  "05417c6dfa9f5b7f6a1d553615a774b4de0e881a",
+                                                                                 "url":  null
+                                                                             },
+                     "config/fancymenu/assets/bizarroland/hud_vida.png":  {
+                                                                              "sha1":  "34ee5f5bc9267161358e5d90f94866634352137c",
+                                                                              "url":  null
+                                                                          },
+                     "config/fancymenu/assets/bizarroland/hud_vida_veneno.png":  {
+                                                                                     "sha1":  "a6be5f071714cd5ef180cb3bd3c969454ef72116",
+                                                                                     "url":  null
+                                                                                 },
+                     "config/fancymenu/assets/bizarroland/hud_vida_wither.png":  {
+                                                                                     "sha1":  "1d9ea2d6c6a8383bc4a7abae6484d403d7eb9c04",
+                                                                                     "url":  null
+                                                                                 },
+                     "config/fancymenu/assets/bizarroland/hud_xp.png":  {
+                                                                            "sha1":  "b58c1cedbafa31f723675c6dd033eeb60500518f",
+                                                                            "url":  null
+                                                                        },
+                     "config/fancymenu/assets/bizarroland/icono_16.png":  {
+                                                                              "sha1":  "20cdc8c01990d071d9b88a3c61529d944730e763",
+                                                                              "url":  null
+                                                                          },
+                     "config/fancymenu/assets/bizarroland/icono_32.png":  {
+                                                                              "sha1":  "615bcdae2ab6223fda9556f59b260cc4fdf4f209",
+                                                                              "url":  null
+                                                                          },
+                     "config/fancymenu/assets/bizarroland/ico_aire.png":  {
+                                                                              "sha1":  "2480283eae6f9418eb536f8adf4a380b633b47df",
+                                                                              "url":  null
+                                                                          },
+                     "config/fancymenu/assets/bizarroland/ico_armadura.png":  {
+                                                                                  "sha1":  "adf83a0633299d15c7dfae00913a1c0b9025870d",
+                                                                                  "url":  null
+                                                                              },
+                     "config/fancymenu/assets/bizarroland/ico_comida.png":  {
+                                                                                "sha1":  "19d2fd74e6df48df282fdee45de753a23b2ac4c0",
+                                                                                "url":  null
+                                                                            },
+                     "config/fancymenu/assets/bizarroland/ico_luna.png":  {
+                                                                              "sha1":  "7fb38a912381aa2edc167c032d4d1ab62a1e7897",
+                                                                              "url":  null
+                                                                          },
+                     "config/fancymenu/assets/bizarroland/ico_moneda.png":  {
+                                                                                "sha1":  "9a93d4d466534455ecf667e1d4d0f68e91517c83",
+                                                                                "url":  null
+                                                                            },
+                     "config/fancymenu/assets/bizarroland/ico_sitio.png":  {
+                                                                               "sha1":  "3285c16659f2fac66639d44d1362365f1bd14635",
+                                                                               "url":  null
+                                                                           },
+                     "config/fancymenu/assets/bizarroland/ico_sol.png":  {
+                                                                             "sha1":  "7b6c7609ca325675ffd21b165bb6e9bc78c41908",
+                                                                             "url":  null
+                                                                         },
+                     "config/fancymenu/assets/bizarroland/ico_vida.png":  {
+                                                                              "sha1":  "87ce7d3521968d42a3ce0bfb781bc5c8db5683ef",
+                                                                              "url":  null
+                                                                          },
+                     "config/fancymenu/assets/bizarroland/lejos.png":  {
+                                                                           "sha1":  "f224a64f439d9c021c86a365cfc2d106b6cf56bd",
+                                                                           "url":  null
+                                                                       },
+                     "config/fancymenu/assets/bizarroland/logo.png":  {
+                                                                          "sha1":  "9a395336d286ea0286d06a5d6c1e770593277093",
+                                                                          "url":  null
+                                                                      },
+                     "config/fancymenu/assets/bizarroland/menu_fondo.png":  {
+                                                                                "sha1":  "cdbf42e4147ee524451dcb4e85e1e4ded227ec85",
+                                                                                "url":  null
+                                                                            },
+                     "config/fancymenu/assets/bizarroland/pausa_panel.png":  {
+                                                                                 "sha1":  "2c7708b9aaa1c8203dc57d7fe17faccd3d6cd070",
+                                                                                 "url":  null
+                                                                             },
+                     "config/fancymenu/assets/bizarroland/persona_melena.png":  {
+                                                                                    "sha1":  "6d79ea7513dfeddf4d0e1a359be4c5f0a7d49e96",
+                                                                                    "url":  null
+                                                                                },
+                     "config/fancymenu/assets/bizarroland/persona_rojo.png":  {
+                                                                                  "sha1":  "71b4e30cff040557e69f292d1cf288c5c1ae8a34",
+                                                                                  "url":  null
+                                                                              },
+                     "config/fancymenu/assets/bizarroland/pueblo.png":  {
+                                                                            "sha1":  "30d341f0ac50c907f35eb609e70a1b2bea1cb9e6",
+                                                                            "url":  null
+                                                                        },
+                     "config/fancymenu/assets/bizarroland/punto_off.png":  {
+                                                                               "sha1":  "901887cfaf88a5beafbdbb9b5b1cb6fffb1a5acc",
+                                                                               "url":  null
+                                                                           },
+                     "config/fancymenu/assets/bizarroland/punto_on.png":  {
+                                                                              "sha1":  "55264dc9befc9ece156f8d17aa1855f144612ebf",
+                                                                              "url":  null
+                                                                          },
+                     "config/fancymenu/assets/bizarroland/sombra.png":  {
+                                                                            "sha1":  "857bed8d4a0b83860be4dc192d6e1f07979a127a",
+                                                                            "url":  null
+                                                                        },
+                     "config/fancymenu/assets/bizarroland/suelo.png":  {
+                                                                           "sha1":  "f29a79f985617da3c7cd239e60fce74dc2dee7a7",
+                                                                           "url":  null
+                                                                       },
+                     "config/fancymenu/customization/bizarroland_carga.txt":  {
+                                                                                  "sha1":  "81143b13e6de15273f552f0664d679853f153cff",
+                                                                                  "url":  null
+                                                                              },
+                     "config/fancymenu/customization/bizarroland_entrar_conectando.txt":  {
+                                                                                              "sha1":  "7e98688974064d0efe15653539f583ebb6999a8f",
+                                                                                              "url":  null
+                                                                                          },
+                     "config/fancymenu/customization/bizarroland_entrar_mensaje.txt":  {
+                                                                                           "sha1":  "80473e76ab6d6e451af35f07b12128ac88eda281",
+                                                                                           "url":  null
+                                                                                       },
+                     "config/fancymenu/customization/bizarroland_entrar_mundo.txt":  {
+                                                                                         "sha1":  "232f535753ee6566c47e6d9cf00f7897364ba3ed",
+                                                                                         "url":  null
+                                                                                     },
+                     "config/fancymenu/customization/bizarroland_entrar_progreso.txt":  {
+                                                                                            "sha1":  "9739afddc95531c46d09fb91843671b5e38bf705",
+                                                                                            "url":  null
+                                                                                        },
+                     "config/fancymenu/customization/bizarroland_entrar_terreno.txt":  {
+                                                                                           "sha1":  "015adbf83cd4d7485103e27f239d0f9dc388c622",
+                                                                                           "url":  null
+                                                                                       },
+                     "config/fancymenu/customization/bizarroland_hud.txt":  {
+                                                                                "sha1":  "fcf67af3f6184ff70b09e3925313830a3a2740fa",
+                                                                                "url":  null
+                                                                            },
+                     "config/fancymenu/customization/bizarroland_menu_inicio.txt":  {
+                                                                                        "sha1":  "22504e0d9ee7c62b59eca2928a1b0d5933250534",
+                                                                                        "url":  null
+                                                                                    },
+                     "config/fancymenu/customization/bizarroland_pausa.txt":  {
+                                                                                  "sha1":  "74b718d6258c94658f6284eb7487a4a554061ead",
+                                                                                  "url":  null
+                                                                              },
+                     "config/fancymenu/ui_themes/cherry_blossom.json":  {
+                                                                            "sha1":  "9a453a566f041ddbc39e17918acdac90f6eaed38",
+                                                                            "url":  null
+                                                                        },
+                     "config/fancymenu/ui_themes/cozy_campfire.json":  {
+                                                                           "sha1":  "e7fbd4e11f3e969d20d7c713e61fa6d6cedd077e",
+                                                                           "url":  null
+                                                                       },
+                     "config/fancymenu/ui_themes/dark.json":  {
+                                                                  "sha1":  "50cf262abee1419409064d3f3cb08771eff71318",
+                                                                  "url":  null
+                                                              },
+                     "config/fancymenu/ui_themes/dark_high_contrast.json":  {
+                                                                                "sha1":  "9583fa877b286337557aae3429f91d66682091b7",
+                                                                                "url":  null
+                                                                            },
+                     "config/fancymenu/ui_themes/light.json":  {
+                                                                   "sha1":  "5b9e9bc9d4d683584c919bcdae3b75581ae42f60",
+                                                                   "url":  null
+                                                               },
+                     "config/fancymenu/ui_themes/light_high_contrast.json":  {
+                                                                                 "sha1":  "8a290f6e1a0bdf2be972878e1c134a0c31f4a069",
+                                                                                 "url":  null
+                                                                             },
+                     "config/fancymenu/ui_themes/pumpkin_soup.json":  {
+                                                                          "sha1":  "39c96a61bdeb936b151e38d0050b70abb78e3620",
+                                                                          "url":  null
+                                                                      },
+                     "config/fancymenu/ui_themes/purple_void.json":  {
+                                                                         "sha1":  "9e38ca299adfe6ab2ad331c6adb80e26ff823da8",
+                                                                         "url":  null
+                                                                     },
+                     "config/fancymenu/ui_themes/spooky_season.json":  {
+                                                                           "sha1":  "9fa05d2794bdec26dee5224075c98bd7da9c1a0d",
+                                                                           "url":  null
+                                                                       },
+                     "config/drippyloadingscreen/early_loading_startup_profile.properties":  {
+                                                                                                 "sha1":  "8cde3729b331feb185415c6f3d213f4c4ce168dd",
+                                                                                                 "url":  null
+                                                                                             },
+                     "config/drippyloadingscreen/options.txt":  {
+                                                                    "sha1":  "bd53af8b975bf55f462b9ec54b031b9c10251600",
+                                                                    "url":  null
+                                                                },
+                     "config/dungeonconfig/dungeonconfig.json5":  {
+                                                                      "sha1":  "0a912db6e5042fb2230bd38da325c37c1e39449d",
+                                                                      "url":  null
+                                                                  },
+                     "config/create-client.toml":  {
+                                                       "sha1":  "267d5baf86c5a13a8b5ff99d7f0b119ef892960d",
+                                                       "url":  null
+                                                   },
+                     "config/irons_spellbooks-client.toml":  {
+                                                                 "sha1":  "2fe04e1f58df68c4408a58fd31a76b1540941766",
+                                                                 "url":  null
+                                                             },
+                     "config/supplementaries-client.toml":  {
+                                                                "sha1":  "0682d8d8593e4793c03a5ef56cfb36ce2fd75226",
+                                                                "url":  null
+                                                            },
+                     "kubejs/assets/bizarroland_cine_audio.zip":  {
+                                                                      "sha1":  "f2cdb20605b4cca66612f09171aacc6a667657c2",
+                                                                      "url":  null
+                                                                  },
+                     "kubejs/assets/bizarroland_inventario.zip":  {
+                                                                      "sha1":  "a262fb8070dee4620a2d743407a6ae6438c58553",
+                                                                      "url":  null
+                                                                  },
+                     "kubejs/assets/kubejs/textures/block/example_block.png":  {
+                                                                                   "sha1":  "87f5ec8c26493050fc83543af8d33f2d28a98766",
+                                                                                   "url":  null
+                                                                               },
+                     "kubejs/assets/kubejs/textures/item/example_item.png":  {
+                                                                                 "sha1":  "d9912cb709ad496b10f19f8b2c66d1e419eb760c",
+                                                                                 "url":  null
+                                                                             }
+                 }
+}

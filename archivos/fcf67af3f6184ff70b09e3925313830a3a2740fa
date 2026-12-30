@@ -1,0 +1,595 @@
+type = fancymenu_layout
+
+layout-meta {
+  identifier = de.keksuccino.spiffyhud.customization.SpiffyOverlayScreen
+  render_custom_elements_behind_vanilla = false
+  last_edited_time = 1798167000000
+  is_enabled = true
+  widget_identifier_revision = 2
+  randommode = false
+  randomgroup = 1
+  randomonlyfirsttime = false
+  layout_index = 0
+}
+
+element {
+  element_type = image
+  instance_identifier = bizarro_e23
+  custom_element_layer_name = Aviso: poca vida
+  anchor_point = bottom-centered
+  sticky_anchor = false
+  stay_on_screen = false
+  x = -83
+  y = -40
+  width = 74
+  height = 11
+  source = [source:local]/config/fancymenu/assets/bizarroland/hud_alerta.png
+  [loading_requirement_group:vivo] = [group_mode:or]
+  [loading_requirement:fancymenu_visibility_requirement_is_survival][requirement_mode:if][group:vivo][req_id:bizarro_r24] = 
+  [loading_requirement:fancymenu_visibility_requirement_is_adventure][requirement_mode:if][group:vivo][req_id:bizarro_r25] = 
+  [loading_requirement:fancymenu_visibility_requirement_is_number][requirement_mode:if][req_id:bizarro_r26] = ["mode":"smaller-than-or-equals","number":"{"placeholder":"current_player_health_percent"}","compare_with":"25"]$
+}
+
+element {
+  element_type = progress_bar
+  instance_identifier = bizarro_e27
+  custom_element_layer_name = Vida
+  anchor_point = bottom-centered
+  sticky_anchor = false
+  stay_on_screen = false
+  x = -82
+  y = -39
+  width = 72
+  height = 9
+  bar_texture = [source:local]/config/fancymenu/assets/bizarroland/hud_vida.png
+  bar_nine_slice = false
+  background_nine_slice = false
+  direction = right
+  progress_for_element_anchor = false
+  value_mode = percentage
+  progress_source = {"placeholder":"current_player_health_percent"}
+  smooth_filling_animation = true
+  background_texture = [source:local]/config/fancymenu/assets/bizarroland/hud_fondo.png
+  [loading_requirement_group:vivo] = [group_mode:or]
+  [loading_requirement:fancymenu_visibility_requirement_is_survival][requirement_mode:if][group:vivo][req_id:bizarro_r28] = 
+  [loading_requirement:fancymenu_visibility_requirement_is_adventure][requirement_mode:if][group:vivo][req_id:bizarro_r29] = 
+  [loading_requirement:is_player_poisoned][requirement_mode:if_not][req_id:bizarro_r30] = 
+  [loading_requirement:is_player_withered][requirement_mode:if_not][req_id:bizarro_r31] = 
+}
+
+element {
+  element_type = progress_bar
+  instance_identifier = bizarro_e32
+  custom_element_layer_name = Vida (veneno)
+  anchor_point = bottom-centered
+  sticky_anchor = false
+  stay_on_screen = false
+  x = -82
+  y = -39
+  width = 72
+  height = 9
+  bar_texture = [source:local]/config/fancymenu/assets/bizarroland/hud_vida_veneno.png
+  bar_nine_slice = false
+  background_nine_slice = false
+  direction = right
+  progress_for_element_anchor = false
+  value_mode = percentage
+  progress_source = {"placeholder":"current_player_health_percent"}
+  smooth_filling_animation = true
+  background_texture = [source:local]/config/fancymenu/assets/bizarroland/hud_fondo.png
+  [loading_requirement_group:vivo] = [group_mode:or]
+  [loading_requirement:fancymenu_visibility_requirement_is_survival][requirement_mode:if][group:vivo][req_id:bizarro_r33] = 
+  [loading_requirement:fancymenu_visibility_requirement_is_adventure][requirement_mode:if][group:vivo][req_id:bizarro_r34] = 
+  [loading_requirement:is_player_poisoned][requirement_mode:if][req_id:bizarro_r35] = 
+  [loading_requirement:is_player_withered][requirement_mode:if_not][req_id:bizarro_r36] = 
+}
+
+element {
+  element_type = progress_bar
+  instance_identifier = bizarro_e37
+  custom_element_layer_name = Vida (wither)
+  anchor_point = bottom-centered
+  sticky_anchor = false
+  stay_on_screen = false
+  x = -82
+  y = -39
+  width = 72
+  height = 9
+  bar_texture = [source:local]/config/fancymenu/assets/bizarroland/hud_vida_wither.png
+  bar_nine_slice = false
+  background_nine_slice = false
+  direction = right
+  progress_for_element_anchor = false
+  value_mode = percentage
+  progress_source = {"placeholder":"current_player_health_percent"}
+  smooth_filling_animation = true
+  background_texture = [source:local]/config/fancymenu/assets/bizarroland/hud_fondo.png
+  [loading_requirement_group:vivo] = [group_mode:or]
+  [loading_requirement:fancymenu_visibility_requirement_is_survival][requirement_mode:if][group:vivo][req_id:bizarro_r38] = 
+  [loading_requirement:fancymenu_visibility_requirement_is_adventure][requirement_mode:if][group:vivo][req_id:bizarro_r39] = 
+  [loading_requirement:is_player_withered][requirement_mode:if][req_id:bizarro_r40] = 
+}
+
+element {
+  element_type = progress_bar
+  instance_identifier = bizarro_e41
+  custom_element_layer_name = Vida extra
+  anchor_point = bottom-centered
+  sticky_anchor = false
+  stay_on_screen = false
+  x = -82
+  y = -39
+  width = 72
+  height = 9
+  bar_texture = [source:local]/config/fancymenu/assets/bizarroland/hud_extra.png
+  bar_nine_slice = false
+  background_nine_slice = false
+  direction = right
+  progress_for_element_anchor = false
+  value_mode = percentage
+  progress_source = {"placeholder":"current_player_absorption_health_percent"}
+  smooth_filling_animation = true
+  background_color = #00000000
+  [loading_requirement_group:vivo] = [group_mode:or]
+  [loading_requirement:fancymenu_visibility_requirement_is_survival][requirement_mode:if][group:vivo][req_id:bizarro_r42] = 
+  [loading_requirement:fancymenu_visibility_requirement_is_adventure][requirement_mode:if][group:vivo][req_id:bizarro_r43] = 
+  [loading_requirement:has_player_absorption_hearts][requirement_mode:if][req_id:bizarro_r44] = 
+}
+
+element {
+  element_type = image
+  instance_identifier = bizarro_e45
+  custom_element_layer_name = Icono vida
+  anchor_point = bottom-centered
+  sticky_anchor = false
+  stay_on_screen = false
+  x = -91
+  y = -40
+  width = 11
+  height = 11
+  source = [source:local]/config/fancymenu/assets/bizarroland/ico_vida.png
+  [loading_requirement_group:vivo] = [group_mode:or]
+  [loading_requirement:fancymenu_visibility_requirement_is_survival][requirement_mode:if][group:vivo][req_id:bizarro_r46] = 
+  [loading_requirement:fancymenu_visibility_requirement_is_adventure][requirement_mode:if][group:vivo][req_id:bizarro_r47] = 
+}
+
+element {
+  element_type = spiffy_single_line_text
+  instance_identifier = bizarro_e48
+  custom_element_layer_name = Número de vida
+  anchor_point = bottom-centered
+  sticky_anchor = true
+  stay_on_screen = false
+  x = -45
+  y = -29
+  width = 20
+  height = 9
+  text = &f{"placeholder":"calc","values":{"decimal":"false","expression":"ceil({"placeholder":"current_player_health"})"}}
+  text_scale = 1.0
+  [loading_requirement_group:vivo] = [group_mode:or]
+  [loading_requirement:fancymenu_visibility_requirement_is_survival][requirement_mode:if][group:vivo][req_id:bizarro_r49] = 
+  [loading_requirement:fancymenu_visibility_requirement_is_adventure][requirement_mode:if][group:vivo][req_id:bizarro_r50] = 
+}
+
+element {
+  element_type = progress_bar
+  instance_identifier = bizarro_e51
+  custom_element_layer_name = Comida
+  anchor_point = bottom-centered
+  sticky_anchor = false
+  stay_on_screen = false
+  x = 10
+  y = -39
+  width = 72
+  height = 9
+  bar_texture = [source:local]/config/fancymenu/assets/bizarroland/hud_comida.png
+  bar_nine_slice = false
+  background_nine_slice = false
+  direction = left
+  progress_for_element_anchor = false
+  value_mode = percentage
+  progress_source = {"placeholder":"current_player_hunger_percent"}
+  smooth_filling_animation = true
+  background_texture = [source:local]/config/fancymenu/assets/bizarroland/hud_fondo.png
+  [loading_requirement_group:vivo] = [group_mode:or]
+  [loading_requirement:fancymenu_visibility_requirement_is_survival][requirement_mode:if][group:vivo][req_id:bizarro_r52] = 
+  [loading_requirement:fancymenu_visibility_requirement_is_adventure][requirement_mode:if][group:vivo][req_id:bizarro_r53] = 
+  [loading_requirement:is_player_riding_entity_with_health][requirement_mode:if_not][req_id:bizarro_r54] = 
+}
+
+element {
+  element_type = progress_bar
+  instance_identifier = bizarro_e55
+  custom_element_layer_name = Saciedad
+  anchor_point = bottom-centered
+  sticky_anchor = false
+  stay_on_screen = false
+  x = 10
+  y = -39
+  width = 72
+  height = 9
+  bar_texture = [source:local]/config/fancymenu/assets/bizarroland/hud_saciedad.png
+  bar_nine_slice = false
+  background_nine_slice = false
+  direction = left
+  progress_for_element_anchor = false
+  value_mode = float
+  progress_source = {"placeholder":"calc","values":{"decimal":"true","expression":"{"placeholder":"current_player_hunger_saturation"} / 20"}}
+  smooth_filling_animation = true
+  background_color = #00000000
+  [loading_requirement_group:vivo] = [group_mode:or]
+  [loading_requirement:fancymenu_visibility_requirement_is_survival][requirement_mode:if][group:vivo][req_id:bizarro_r56] = 
+  [loading_requirement:fancymenu_visibility_requirement_is_adventure][requirement_mode:if][group:vivo][req_id:bizarro_r57] = 
+  [loading_requirement:is_player_riding_entity_with_health][requirement_mode:if_not][req_id:bizarro_r58] = 
+}
+
+element {
+  element_type = image
+  instance_identifier = bizarro_e59
+  custom_element_layer_name = Icono comida
+  anchor_point = bottom-centered
+  sticky_anchor = false
+  stay_on_screen = false
+  x = 80
+  y = -40
+  width = 11
+  height = 11
+  source = [source:local]/config/fancymenu/assets/bizarroland/ico_comida.png
+  [loading_requirement_group:vivo] = [group_mode:or]
+  [loading_requirement:fancymenu_visibility_requirement_is_survival][requirement_mode:if][group:vivo][req_id:bizarro_r60] = 
+  [loading_requirement:fancymenu_visibility_requirement_is_adventure][requirement_mode:if][group:vivo][req_id:bizarro_r61] = 
+  [loading_requirement:is_player_riding_entity_with_health][requirement_mode:if_not][req_id:bizarro_r62] = 
+}
+
+element {
+  element_type = spiffy_single_line_text
+  instance_identifier = bizarro_e63
+  custom_element_layer_name = Número de comida
+  anchor_point = bottom-centered
+  sticky_anchor = true
+  stay_on_screen = false
+  x = 46
+  y = -29
+  width = 20
+  height = 9
+  text = &f{"placeholder":"current_player_hunger"}
+  text_scale = 1.0
+  [loading_requirement_group:vivo] = [group_mode:or]
+  [loading_requirement:fancymenu_visibility_requirement_is_survival][requirement_mode:if][group:vivo][req_id:bizarro_r64] = 
+  [loading_requirement:fancymenu_visibility_requirement_is_adventure][requirement_mode:if][group:vivo][req_id:bizarro_r65] = 
+  [loading_requirement:is_player_riding_entity_with_health][requirement_mode:if_not][req_id:bizarro_r66] = 
+}
+
+element {
+  element_type = progress_bar
+  instance_identifier = bizarro_e67
+  custom_element_layer_name = Armadura
+  anchor_point = bottom-centered
+  sticky_anchor = false
+  stay_on_screen = false
+  x = -82
+  y = -46
+  width = 72
+  height = 5
+  bar_texture = [source:local]/config/fancymenu/assets/bizarroland/hud_armadura.png
+  bar_nine_slice = false
+  background_nine_slice = false
+  direction = right
+  progress_for_element_anchor = false
+  value_mode = percentage
+  progress_source = {"placeholder":"current_player_armor_percent"}
+  smooth_filling_animation = true
+  background_texture = [source:local]/config/fancymenu/assets/bizarroland/hud_fondo_s.png
+  [loading_requirement_group:vivo] = [group_mode:or]
+  [loading_requirement:fancymenu_visibility_requirement_is_survival][requirement_mode:if][group:vivo][req_id:bizarro_r68] = 
+  [loading_requirement:fancymenu_visibility_requirement_is_adventure][requirement_mode:if][group:vivo][req_id:bizarro_r69] = 
+  [loading_requirement:fancymenu_visibility_requirement_is_number][requirement_mode:if][req_id:bizarro_r70] = ["mode":"bigger-than","number":"{"placeholder":"current_player_armor"}","compare_with":"0"]$
+}
+
+element {
+  element_type = image
+  instance_identifier = bizarro_e71
+  custom_element_layer_name = Icono armadura
+  anchor_point = bottom-centered
+  sticky_anchor = false
+  stay_on_screen = false
+  x = -89
+  y = -47
+  width = 7
+  height = 7
+  source = [source:local]/config/fancymenu/assets/bizarroland/ico_armadura.png
+  [loading_requirement_group:vivo] = [group_mode:or]
+  [loading_requirement:fancymenu_visibility_requirement_is_survival][requirement_mode:if][group:vivo][req_id:bizarro_r72] = 
+  [loading_requirement:fancymenu_visibility_requirement_is_adventure][requirement_mode:if][group:vivo][req_id:bizarro_r73] = 
+  [loading_requirement:fancymenu_visibility_requirement_is_number][requirement_mode:if][req_id:bizarro_r74] = ["mode":"bigger-than","number":"{"placeholder":"current_player_armor"}","compare_with":"0"]$
+}
+
+element {
+  element_type = progress_bar
+  instance_identifier = bizarro_e75
+  custom_element_layer_name = Experiencia
+  anchor_point = bottom-centered
+  sticky_anchor = false
+  stay_on_screen = false
+  x = -91
+  y = -29
+  width = 182
+  height = 5
+  bar_texture = [source:local]/config/fancymenu/assets/bizarroland/hud_xp.png
+  bar_nine_slice = false
+  background_nine_slice = false
+  direction = right
+  progress_for_element_anchor = false
+  value_mode = percentage
+  progress_source = {"placeholder":"current_player_exp_progress"}
+  smooth_filling_animation = true
+  background_texture = [source:local]/config/fancymenu/assets/bizarroland/hud_fondo_xp.png
+  [loading_requirement_group:vivo] = [group_mode:or]
+  [loading_requirement:fancymenu_visibility_requirement_is_survival][requirement_mode:if][group:vivo][req_id:bizarro_r76] = 
+  [loading_requirement:fancymenu_visibility_requirement_is_adventure][requirement_mode:if][group:vivo][req_id:bizarro_r77] = 
+  [loading_requirement:is_player_riding_jumpable_entity][requirement_mode:if_not][req_id:bizarro_r78] = 
+}
+
+element {
+  element_type = spiffy_single_line_text
+  instance_identifier = bizarro_e79
+  custom_element_layer_name = Nivel
+  anchor_point = bottom-centered
+  sticky_anchor = true
+  stay_on_screen = false
+  x = 0
+  y = -27
+  width = 20
+  height = 9
+  text = &a{"placeholder":"current_player_level"}
+  text_scale = 1.0
+  [loading_requirement_group:vivo] = [group_mode:or]
+  [loading_requirement:fancymenu_visibility_requirement_is_survival][requirement_mode:if][group:vivo][req_id:bizarro_r80] = 
+  [loading_requirement:fancymenu_visibility_requirement_is_adventure][requirement_mode:if][group:vivo][req_id:bizarro_r81] = 
+  [loading_requirement:fancymenu_visibility_requirement_is_number][requirement_mode:if][req_id:bizarro_r82] = ["mode":"bigger-than","number":"{"placeholder":"current_player_level"}","compare_with":"0"]$
+}
+
+element {
+  element_type = progress_bar
+  instance_identifier = bizarro_e83
+  custom_element_layer_name = Aire
+  anchor_point = mid-centered
+  sticky_anchor = false
+  stay_on_screen = false
+  x = -32
+  y = 22
+  width = 72
+  height = 9
+  bar_texture = [source:local]/config/fancymenu/assets/bizarroland/hud_aire.png
+  bar_nine_slice = false
+  background_nine_slice = false
+  direction = right
+  progress_for_element_anchor = false
+  value_mode = percentage
+  progress_source = {"placeholder":"current_player_oxygen_percent"}
+  smooth_filling_animation = true
+  background_texture = [source:local]/config/fancymenu/assets/bizarroland/hud_fondo.png
+  [loading_requirement_group:vivo] = [group_mode:or]
+  [loading_requirement:fancymenu_visibility_requirement_is_survival][requirement_mode:if][group:vivo][req_id:bizarro_r84] = 
+  [loading_requirement:fancymenu_visibility_requirement_is_adventure][requirement_mode:if][group:vivo][req_id:bizarro_r85] = 
+  [loading_requirement:fancymenu_visibility_requirement_is_number][requirement_mode:if][req_id:bizarro_r86] = ["mode":"smaller-than","number":"{"placeholder":"current_player_oxygen_percent"}","compare_with":"100"]$
+}
+
+element {
+  element_type = image
+  instance_identifier = bizarro_e87
+  custom_element_layer_name = Icono aire
+  anchor_point = mid-centered
+  sticky_anchor = false
+  stay_on_screen = false
+  x = -41
+  y = 22
+  width = 8
+  height = 8
+  source = [source:local]/config/fancymenu/assets/bizarroland/ico_aire.png
+  [loading_requirement_group:vivo] = [group_mode:or]
+  [loading_requirement:fancymenu_visibility_requirement_is_survival][requirement_mode:if][group:vivo][req_id:bizarro_r88] = 
+  [loading_requirement:fancymenu_visibility_requirement_is_adventure][requirement_mode:if][group:vivo][req_id:bizarro_r89] = 
+  [loading_requirement:fancymenu_visibility_requirement_is_number][requirement_mode:if][req_id:bizarro_r90] = ["mode":"smaller-than","number":"{"placeholder":"current_player_oxygen_percent"}","compare_with":"100"]$
+}
+
+element {
+  element_type = image
+  instance_identifier = bizarro_e91
+  custom_element_layer_name = Tarjeta
+  anchor_point = top-right
+  sticky_anchor = false
+  stay_on_screen = false
+  x = -136
+  y = 4
+  width = 132
+  height = 45
+  source = [source:local]/config/fancymenu/assets/bizarroland/hud_tarjeta.png
+  [loading_requirement:is_debug_overlay_enabled][requirement_mode:if_not][req_id:bizarro_r92] = 
+}
+
+element {
+  element_type = image
+  instance_identifier = bizarro_e93
+  custom_element_layer_name = Icono sol
+  anchor_point = top-right
+  sticky_anchor = false
+  stay_on_screen = false
+  x = -130
+  y = 8
+  width = 9
+  height = 9
+  source = [source:local]/config/fancymenu/assets/bizarroland/ico_sol.png
+  [loading_requirement:is_debug_overlay_enabled][requirement_mode:if_not][req_id:bizarro_r94] = 
+  [loading_requirement:fancymenu_visibility_requirement_is_number][requirement_mode:if][req_id:bizarro_r95] = ["mode":"bigger-than-or-equals","number":"{"placeholder":"world_daytime_hour"}","compare_with":"6"]$
+  [loading_requirement:fancymenu_visibility_requirement_is_number][requirement_mode:if][req_id:bizarro_r96] = ["mode":"smaller-than","number":"{"placeholder":"world_daytime_hour"}","compare_with":"20"]$
+}
+
+element {
+  element_type = image
+  instance_identifier = bizarro_e97
+  custom_element_layer_name = Icono luna
+  anchor_point = top-right
+  sticky_anchor = false
+  stay_on_screen = false
+  x = -130
+  y = 8
+  width = 9
+  height = 9
+  source = [source:local]/config/fancymenu/assets/bizarroland/ico_luna.png
+  [loading_requirement_group:noche] = [group_mode:or]
+  [loading_requirement:is_debug_overlay_enabled][requirement_mode:if_not][req_id:bizarro_r98] = 
+  [loading_requirement:fancymenu_visibility_requirement_is_number][requirement_mode:if][group:noche][req_id:bizarro_r99] = ["mode":"smaller-than","number":"{"placeholder":"world_daytime_hour"}","compare_with":"6"]$
+  [loading_requirement:fancymenu_visibility_requirement_is_number][requirement_mode:if][group:noche][req_id:bizarro_r100] = ["mode":"bigger-than-or-equals","number":"{"placeholder":"world_daytime_hour"}","compare_with":"20"]$
+}
+
+element {
+  element_type = spiffy_single_line_text
+  instance_identifier = bizarro_e101
+  custom_element_layer_name = Hora y día
+  anchor_point = top-right
+  sticky_anchor = false
+  stay_on_screen = false
+  x = -116
+  y = 9
+  width = 20
+  height = 9
+  text = &f{"placeholder":"world_daytime_hour"}:{"placeholder":"world_daytime_minute"} &7· Día {"placeholder":"calc","values":{"decimal":"false","expression":"floor({"placeholder":"world_daytime"} / 24000) + 1"}}
+  text_scale = 1.0
+  [loading_requirement:is_debug_overlay_enabled][requirement_mode:if_not][req_id:bizarro_r102] = 
+}
+
+element {
+  element_type = image
+  instance_identifier = bizarro_e103
+  custom_element_layer_name = Icono sitio
+  anchor_point = top-right
+  sticky_anchor = false
+  stay_on_screen = false
+  x = -130
+  y = 22
+  width = 9
+  height = 9
+  source = [source:local]/config/fancymenu/assets/bizarroland/ico_sitio.png
+  [loading_requirement:is_debug_overlay_enabled][requirement_mode:if_not][req_id:bizarro_r104] = 
+}
+
+element {
+  element_type = spiffy_single_line_text
+  instance_identifier = bizarro_e105
+  custom_element_layer_name = Sitio: Valdemoro
+  anchor_point = top-right
+  sticky_anchor = false
+  stay_on_screen = false
+  x = -116
+  y = 23
+  width = 20
+  height = 9
+  text = Valdemoro
+  text_scale = 1.0
+  [loading_requirement_group:v] = [group_mode:or]
+  [loading_requirement:is_debug_overlay_enabled][requirement_mode:if_not][req_id:bizarro_r106] = 
+  [loading_requirement:fancymenu_visibility_requirement_is_text][requirement_mode:if][group:v][req_id:bizarro_r107] = ["mode":"starts-with","text":"{"placeholder":"current_dimension","values":{"as_key":"true"}}","compare_with":"bizarroland:pueb"]$
+  [loading_requirement:fancymenu_visibility_requirement_is_text][requirement_mode:if][group:v][req_id:bizarro_r108] = ["mode":"starts-with","text":"{"placeholder":"current_dimension","values":{"as_key":"true"}}","compare_with":"bizarroland:valdemoro"]$
+}
+
+element {
+  element_type = spiffy_single_line_text
+  instance_identifier = bizarro_e109
+  custom_element_layer_name = Sitio: bioma
+  anchor_point = top-right
+  sticky_anchor = false
+  stay_on_screen = false
+  x = -116
+  y = 23
+  width = 20
+  height = 9
+  text = &f{"placeholder":"current_biome","values":{"as_key":"false"}}
+  text_scale = {"placeholder":"minnum","values":{"first":"1.0","second":"{"placeholder":"calc","values":{"decimal":"true","expression":"104 / ({"placeholder":"text_width","values":{"text":"{"placeholder":"current_biome","values":{"as_key":"false"}}"}} + 1)"}}"}}
+  [loading_requirement:is_debug_overlay_enabled][requirement_mode:if_not][req_id:bizarro_r110] = 
+  [loading_requirement:fancymenu_visibility_requirement_is_text][requirement_mode:if_not][req_id:bizarro_r111] = ["mode":"starts-with","text":"{"placeholder":"current_dimension","values":{"as_key":"true"}}","compare_with":"bizarroland:pueb"]$
+  [loading_requirement:fancymenu_visibility_requirement_is_text][requirement_mode:if_not][req_id:bizarro_r112] = ["mode":"starts-with","text":"{"placeholder":"current_dimension","values":{"as_key":"true"}}","compare_with":"bizarroland:valdemoro"]$
+}
+
+element {
+  element_type = image
+  instance_identifier = bizarro_e113
+  custom_element_layer_name = Icono moneda
+  anchor_point = top-right
+  sticky_anchor = false
+  stay_on_screen = false
+  x = -131
+  y = 35
+  width = 11
+  height = 11
+  source = [source:local]/config/fancymenu/assets/bizarroland/ico_moneda.png
+  [loading_requirement:is_debug_overlay_enabled][requirement_mode:if_not][req_id:bizarro_r114] = 
+}
+
+element {
+  element_type = spiffy_single_line_text
+  instance_identifier = bizarro_e115
+  custom_element_layer_name = Oros encima
+  anchor_point = top-right
+  sticky_anchor = false
+  stay_on_screen = false
+  x = -116
+  y = 37
+  width = 20
+  height = 9
+  text = &6{"placeholder":"inventory_item_count","values":{"item":"bizarrocoin:moneda_oro"}} &7oros encima
+  text_scale = 1.0
+  [loading_requirement:is_debug_overlay_enabled][requirement_mode:if_not][req_id:bizarro_r116] = 
+}
+
+element {
+  element_type = spiffy_vanillalike_effects
+  instance_identifier = bizarro_e117
+  custom_element_layer_name = Efectos
+  anchor_point = top-right
+  sticky_anchor = true
+  stay_on_screen = false
+  x = -4
+  y = 52
+  width = 100
+  height = 60
+  body_alignment = top_right
+  [loading_requirement:is_debug_overlay_enabled][requirement_mode:if_not][req_id:bizarro_r118] = 
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = spiffy_health_bar_dummy
+  is_hidden = true
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = spiffy_food_bar_dummy
+  is_hidden = true
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = spiffy_armor_bar_dummy
+  is_hidden = true
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = spiffy_air_bar_dummy
+  is_hidden = true
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = spiffy_experience_bar_dummy
+  is_hidden = true
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = spiffy_effects_dummy
+  is_hidden = true
+}
+
