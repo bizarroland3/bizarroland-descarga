@@ -1,6 +1,6 @@
 {
-    "version":  "02/01/2027 01:02",
-    "numero":  202701020102,
+    "version":  "02/01/2027 01:26",
+    "numero":  202701020126,
     "instalador":  4,
     "archivos":  {
                      "mods/addictives-4.0.7-neoforge.jar":  {
@@ -59,8 +59,8 @@
                                                                                 "sha1":  "5b73537b908764f2d3fd593a0f56a8b1b034bc50",
                                                                                 "url":  "https://cdn.modrinth.com/data/iHLDc0eo/versions/uPFbnD32/better-advanced-tooltips-2101.1.0-build.5.jar"
                                                                             },
-                     "mods/bizarroland-0.21.0.jar":  {
-                                                         "sha1":  "f9f7275d53da33480ce1815aa284dc942f80eea5",
+                     "mods/bizarroland-0.22.0.jar":  {
+                                                         "sha1":  "f4017e2ad373a2e051fbbe8acbfc77ebd368b8fe",
                                                          "url":  null
                                                      },
                      "mods/bizarromapa-0.3.1.jar":  {
